@@ -1,4 +1,4 @@
-# PAN-Based Investor Classification (Excel)
+#Investors-Status-Analysis-Excel
 
 ## Project Overview
 This project analyzes investor data in Excel to find the **total number of investors under each status**. The status is identified from the **4th character of the PAN number**.
