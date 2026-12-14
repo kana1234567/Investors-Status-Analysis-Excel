@@ -22,8 +22,8 @@ This project analyzes investor data in Excel to find the **total number of inves
 | Purpose | Formula |
 |---|---|
 | 4th character of PAN | `=MID(B2,4,1)` |
-| Status lookup | `=VLOOKUP(G2,'Status Map'!A2:B11,2,FALSE)` |
-| Count per status | `=COUNTIF('Clean Data'!H:H,A2)` |
+| Status lookup | `=VLOOKUP(G2,'Status Map'!$B$1:$C$11,2,FALSE)` |
+| Count per status | `=COUNTIF('Investor Data - clean'!H:H,A3)` |
 
 ## Result
 | Status | Investors |
