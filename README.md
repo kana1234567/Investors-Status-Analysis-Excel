@@ -44,4 +44,5 @@ This project analyzes investor data in Excel to find the **total number of inves
 Microsoft Excel (MID, VLOOKUP, COUNTIF, TRIM, Remove Duplicates, Text to Columns)
 
 ## Files
-- `Investors_Summary.xlsx`: Clean data, status mapping and summary
+- `Investors data - clean xlsx`: Clean data, status mapping and summary
+  Investors data - raw .xlsx
